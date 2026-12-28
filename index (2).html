@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keerthana – mentoring and tutoring for girls with autism and ADHD</title>
+<meta name="description" content="1:1 virtual mentoring and tutoring for girls 6–18 with autism and ADHD, from an AuDHD Princeton student. Pilot spots open.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--lilac:#EADCFB;--lilac-deep:#D9C6F5;--plum:#2A1646;--cream:#FFF4FA;--pink:#FF8CC6;--pink-soft:#FBD3E7;--raspberry:#C2347E;--ink:#4A2E6B}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--lilac);color:var(--plum);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.6}
+  a{color:var(--raspberry)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{padding:20px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--plum);font-family:Anton,Impact,sans-serif;font-size:20px;letter-spacing:.05em;text-transform:uppercase}
+  nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-weight:500}
+  nav a{color:var(--plum);text-decoration:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:var(--plum);color:var(--cream);font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:.06em;font-size:14px;border:0;cursor:pointer;font-family:inherit}
+  .btn.ghost{background:transparent;border:2px solid var(--plum);color:var(--plum)}
+  .btn.pink{background:var(--pink);color:var(--plum)}
+  .hero{padding:48px 0 88px}
+  .eyebrow{font-weight:700;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
+  h1{margin:0;font-weight:400;line-height:1}
+  h1 .serif{display:block;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(48px,7vw,84px);color:var(--raspberry)}
+  h1 .bold{display:block;font-family:Anton,Impact,sans-serif;font-size:clamp(40px,6vw,72px);text-transform:uppercase;letter-spacing:.01em;margin-top:6px}
+  .lede{font-size:20px;color:var(--ink);max-width:640px;margin:24px 0 28px}
+  .row{display:flex;gap:12px;flex-wrap:wrap}
+  .pilot-note{margin:18px 0 0;font-size:15px;color:var(--ink)}
+  .pilot-note strong{color:var(--raspberry)}
+  section{padding:80px 0}
+  h2{margin:0 0 10px;font-weight:400;line-height:1.05}
+  h2 .bold{font-family:Anton,Impact,sans-serif;font-size:clamp(34px,5vw,54px);text-transform:uppercase}
+  h2 .serif{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(38px,5.4vw,58px);color:var(--raspberry)}
+  .sub{color:var(--ink);font-size:19px;margin:0 0 36px;max-width:680px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}
+  .card{background:var(--cream);border:1.5px solid var(--plum);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px}
+  .card.dark{background:var(--plum);color:var(--cream)}
+  .card.dark p{color:#E4D6F2}
+  .card.pinkc{background:var(--pink-soft)}
+  .card h3{margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;line-height:1.1;text-transform:uppercase}
+  .card p{margin:0;color:var(--ink)}
+  .card ul{margin:4px 0 0;padding-left:20px;color:var(--ink)}
+  .card.dark ul{color:#E4D6F2}
+  .num{font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--raspberry)}
+  .card.dark .num{color:var(--pink)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px;counter-reset:s}
+  .step{background:#fff;border-radius:18px;padding:22px}
+  .step b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;text-transform:uppercase;margin-bottom:6px}
+  .step p{margin:0;color:var(--ink)}
+  .band{background:var(--plum);color:var(--cream)}
+  .band h2 .bold{color:var(--cream)}
+  .band h2 .serif{color:var(--pink)}
+  .band .sub{color:#E4D6F2}
+  .band .card{color:var(--plum)}
+  .price{background:var(--cream);color:var(--plum);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:10px}
+  .price.featured{border:3px solid var(--pink)}
+  .tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--pink);color:var(--plum);padding:5px 12px;border-radius:999px}
+  .amount{font-family:Anton,Impact,sans-serif;font-size:52px;line-height:1}
+  .amount small{font-family:"DM Sans",sans-serif;font-size:16px;font-weight:500;color:var(--ink)}
+  .price p{margin:0;color:var(--ink)}
+  .scope{background:#fff;border-radius:20px;padding:28px}
+  .scope h3{margin:0 0 8px;font-size:18px}
+  .scope ul{margin:0;padding-left:20px;color:var(--ink)}
+  .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:40px;align-items:start}
+  .about .big{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(28px,3.4vw,38px);line-height:1.2;margin:0}
+  .about p{margin:0 0 14px;color:var(--ink)}
+  .apply{background:var(--plum);color:var(--cream);border-radius:28px;padding:48px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:36px}
+  .apply h2 .bold{color:var(--cream)} .apply h2 .serif{color:var(--pink)}
+  .apply-copy p{color:#E4D6F2;margin:12px 0 0}
+  form{display:flex;flex-direction:column;gap:16px}
+  label,legend{font-weight:700;font-size:15px;display:block;margin-bottom:6px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  input[type=email],input[type=text],input[type=number],select,textarea{width:100%;min-height:52px;padding:0 18px;border-radius:16px;border:2px solid transparent;background:var(--cream);color:var(--plum);font:inherit;font-size:16px}
+  textarea{padding:14px 18px;min-height:100px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pink)}
+  .pills{display:flex;flex-wrap:wrap;gap:8px}
+  .pill{position:relative}
+  .pill input{position:absolute;opacity:0;width:1px;height:1px}
+  .pill span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #6A5590;color:var(--cream);font-size:15px;font-weight:500;cursor:pointer}
+  .pill input:checked + span{background:var(--pink);border-color:var(--pink);color:var(--plum);font-weight:700}
+  .pill input:focus-visible + span{outline:3px solid var(--cream);outline-offset:2px}
+  .checkbox{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px;color:#E4D6F2}
+  .checkbox input{width:20px;height:20px;margin-top:3px;accent-color:var(--pink);flex:none}
+  .fine{font-size:13px;color:#C9B8DE;margin:0}
+  .hidden{position:absolute;left:-9999px}
+  footer{padding:40px 0 48px;border-top:1.5px solid var(--lilac-deep);font-size:15px;color:var(--ink)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+  footer p{margin:0 0 6px}
+  @media (max-width:600px){.apply{padding:36px 20px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Two Tabs Open home">
+      <svg width="18" height="25" viewBox="0 0 80 112" fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" aria-hidden="true"><path d="M20 6h40a16 16 0 0 1 16 16v68a16 16 0 0 1-16 16H20a16 16 0 0 1-16-16V22A16 16 0 0 1 20 6z"/><rect x="22" y="20" width="36" height="34" rx="16"/><circle cx="40" cy="82" r="10"/></svg>
+      Two Tabs Open
+    </a>
+    <nav aria-label="Main">
+      <a href="#help">What I help with</a>
+      <a href="#advocacy">School advocacy</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About me</a>
+      <a class="btn" href="#apply" style="min-height:44px">Apply</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <h1><span class="serif">mentoring and tutoring</span><span class="bold">for girls with autism and ADHD</span></h1>
+      <p class="lede">I'm a student at Princeton University studying Mechanical and Aerospace Engineering. I was diagnosed with AuDHD as a teenager, but like many neurodivergent girls, faced challenges throughout my childhood. I hope to work 1:1 with girls ages 6-18 on navigating everyday tasks, feeling misunderstood, and developing self confidence. I also tutor school subjects and can be an advocate for girls in a school setting.</p>
+      <div class="row">
+        <a class="btn" href="#apply">Apply for a pilot spot</a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+      <p class="pilot-note"><strong>Pilot:</strong> the first 5 families get $35/hour, locked in forever!</p>
+    </div>
+  </div>
+
+  <section id="help" style="padding-top:0">
+    <div class="wrap">
+      <h2><span class="bold">What I </span><span class="serif">help with</span></h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Everyday Tasks</h3>
+          <p>Navigating mornings, homework, chores, getting started on things, and more! We work on building routines that are sustainable.</p>
+        </div>
+        <div class="card pinkc">
+          <h3>Masking and Feeling Misunderstood</h3>
+          <p>I hope to create a safe space where girls do not feel like they need to perform. We can discuss what is causing burnout, and how to discuss these topics amongst family/friends.</p>
+        </div>
+        <div class="card">
+          <h3>Building Self Confidence</h3>
+          <p>Throughout discussions, we can realize all the things she is good at! Over time, we can work to set short and long term goals towards her passions.</p>
+        </div>
+        <div class="card dark">
+          <h3>School subjects</h3>
+          <ul>
+            <li>Math and science</li>
+            <li>Writing and essays</li>
+            <li>Study skills and test prep</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" style="padding-top:0">
+    <div class="wrap">
+      <h2><span class="bold">How it </span><span class="serif">works</span></h2>
+      <div class="steps">
+        <div class="step"><b>1. Free intro call</b><p>A 15-minute video call to see if it's a good fit. For girls under 13, a parent joins too.</p></div>
+        <div class="step"><b>2. Weekly 1:1 sessions</b><p>The same time each week, on video.</p></div>
+        <div class="step"><b>3. A short parent update</b><p>After each session, parents receive a quick note on what we worked on. For girls 13 and up, she decides whether parents get these notes, and which parts.</p></div>
+      </div>
+      <div style="margin-top:20px;background:var(--pink-soft);border-radius:18px;padding:22px 24px">
+        <p style="margin:0 0 8px;font-weight:700">A note on teens and privacy</p>
+        <p style="margin:0 0 8px;color:var(--ink)">For girls under 13, parents get a short note after every session. For girls 13 and up, she decides: parents only get updates if she agrees, and she can choose which parts are shared. Girls 13 and up can also sign up on their own, without a parent.</p>
+        <p style="margin:0 0 8px;color:var(--ink)">I made this decision from my own experiences growing up.</p>
+        <p style="margin:0;color:var(--ink)">The one exception is safety. If I'm ever worried a girl is in danger, I'll follow the law and make sure she gets help, which can mean involving a parent, child protective services or emergency services.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="advocacy">
+    <div class="wrap">
+      <h2><span class="bold">School </span><span class="serif">advocacy</span></h2>
+      <p class="sub">A lot of girls with autism and ADHD get missed. I can help you explain her needs to her school.</p>
+      <ul style="margin:0;padding-left:22px;color:#E4D6F2;font-size:18px;line-height:1.8;max-width:820px">
+        <li>Help getting ready for parent-teacher conferences and IEP or 504 meetings</li>
+        <li>Joining school meetings by video, if you invite me and the school agrees</li>
+        <li>Help writing to teachers, or reaching out to them with your written permission</li>
+      </ul>
+      <p style="margin:24px 0 0;color:#E4D6F2;font-size:15px;max-width:820px">I'm not a lawyer, a special education attorney or a licensed professional. I can help you communicate and prepare, but I can't give legal advice about your rights, represent you in disputes, or make evaluations or diagnoses. I only contact a school with a parent's written permission, and you're always included.</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <h2><span class="bold">Pricing</span></h2>
+      <div class="grid">
+        <div class="price featured">
+          <span class="tag">Pilot · 5 spots</span>
+          <p class="amount">$35<small> / hour</small></p>
+          <p>For the first 5 families. Your rate stays at $35 forever!</p>
+          <a class="btn" href="#apply">Apply for a pilot spot</a>
+        </div>
+        <div class="price">
+          <span class="tag" style="background:var(--lilac)">After the pilot</span>
+          <p class="amount">$50<small> / hour</small></p>
+          <p>The regular rate for ongoing 1:1 mentoring, tutoring or school advocacy.</p>
+        </div>
+        <div class="price">
+          <span class="tag" style="background:var(--lilac)">Coming later</span>
+          <p class="amount" style="font-size:36px">Small groups</p>
+          <p>Group sessions at a lower price per girl.</p>
+        </div>
+      </div>
+      <p style="margin:20px 0 0;color:var(--ink)">If cost is a barrier, email me at <a href="mailto:keerthana@twotabsopen.info">keerthana@twotabsopen.info</a> and we'll figure something out.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="scope">
+        <div>
+          <h3>What this isn't</h3>
+          <ul>
+            <li>Therapy, counseling, an evaluation or a diagnosis</li>
+            <li>Legal advice or legal representation</li>
+            <li>Support for serious situations like abuse, neglect or self-harm. If anything like that comes up, I'll connect you with qualified professionals. If I'm ever worried about a child's safety, I'll follow the law, which can mean contacting child protective services or emergency services.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:0">
+    <div class="wrap about">
+      <div>
+        <h2><span class="bold">About </span><span class="serif">me</span></h2>
+        <p class="big">My elementary school teachers didn't see much in me.</p>
+        <img src="keerthana.jpg" alt="Keerthana smiling in a white collared shirt" width="760" height="950" loading="lazy" style="display:block;width:100%;max-width:420px;height:auto;margin-top:24px;border-radius:20px;border:1.5px solid var(--plum)">
+      </div>
+      <div>
+        <p>I was the AuDHD kid who couldn't sit still and couldn't do things "the right way," and for a long time I believed that meant something was wrong with me. I wasn't diagnosed until I was 17.</p>
+        <p>It took years and a lot of help to find what works for my brain. Today I study aerospace engineering at Princeton, I've done research with MIT, and I run a nonprofit that mentors girls in STEM.</p>
+        <p>I started Two Tabs Open to be the person I needed growing up.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply" style="padding-top:0">
+    <div class="wrap">
+      <div class="apply">
+        <div class="apply-copy">
+          <h2><span class="bold">Apply for a </span><span class="serif">pilot spot</span></h2>
+          <p>Tell me a little about her, or about yourself if you're a teen signing up. I'll email you within a few days to set up a free 15-minute intro call.</p>
+          <p>Girls 13 and up can sign up on their own. A parent's email is optional for teens.</p>
+        </div>
+
+        <form name="pilot" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company">
+          <input type="hidden" name="form-name" value="pilot">
+          <p class="hidden"><label>Leave this empty <input name="company"></label></p>
+          <fieldset>
+            <legend>Who's filling this out?</legend>
+            <div class="pills">
+              <label class="pill"><input type="radio" name="who" value="parent" required><span>A parent or guardian</span></label>
+              <label class="pill"><input type="radio" name="who" value="teen 13+"><span>A teen (13+)</span></label>
+            </div>
+          </fieldset>
+          <div><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required></div>
+          <div><label for="age">Age of the girl being mentored</label><input id="age" name="age" type="number" min="6" max="18" required></div>
+          <div id="parent-wrap" hidden><label for="parent_email">Parent or guardian's email (optional)</label><input id="parent_email" name="parent_email" type="email" placeholder="parent@email.com"></div>
+          <fieldset>
+            <legend>What would help most?</legend>
+            <div class="pills">
+              <label class="pill"><input type="checkbox" name="focus[]" value="everyday tasks"><span>Everyday tasks</span></label>
+              <label class="pill"><input type="checkbox" name="focus[]" value="masking and feeling misunderstood"><span>Masking, feeling misunderstood</span></label>
+              <label class="pill"><input type="checkbox" name="focus[]" value="confidence"><span>Confidence</span></label>
+              <label class="pill"><input type="checkbox" name="focus[]" value="tutoring"><span>Tutoring</span></label>
+              <label class="pill"><input type="checkbox" name="focus[]" value="school advocacy"><span>School advocacy</span></label>
+              <label class="pill"><input type="checkbox" name="focus[]" value="small groups later"><span>Tell me about groups</span></label>
+            </div>
+          </fieldset>
+          <div><label for="notes">Anything else I should know? (optional)</label><textarea id="notes" name="notes" placeholder="Subjects she needs help with, what's been hardest lately, good times for sessions…"></textarea></div>
+          <label class="checkbox"><input type="checkbox" name="consent" value="yes" required> I understand this is mentoring, tutoring and advocacy support, not therapy or legal advice.</label>
+          <button class="btn pink" type="submit">Apply</button>
+          <p class="fine">No payment now. I'll only use your information to set up the intro call, and I never sell or share it.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong>Two Tabs Open</strong> · mentoring and tutoring by Keerthana</p>
+      <p><a href="mailto:keerthana@twotabsopen.info">keerthana@twotabsopen.info</a></p>
+    </div>
+    <div>
+      <p>Looking for AuDHD planners? <a href="/planners.html">See the planners</a></p>
+      <p>AuDHD college student who wants to mentor? <a href="mailto:keerthana@twotabsopen.info?subject=Mentoring%20with%20Two%20Tabs%20Open">Get in touch</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var wrap=document.getElementById('parent-wrap');
+    document.querySelectorAll('input[name="who"]').forEach(function(r){
+      r.addEventListener('change',function(){ wrap.hidden = !(r.checked && r.value==='teen 13+'); });
+    });
+  })();
+</script>
+</body>
+</html>
